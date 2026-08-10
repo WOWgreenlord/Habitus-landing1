@@ -1,0 +1,62 @@
+.button {
+  @include flex-center(true);
+
+  border-radius: var(--border-radius-half);
+  border-color: transparent;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  height: var(--button-height-small);
+  padding-inline: 35px;
+  font-size: 16px;
+  font-weight: 600;
+
+  @include hover {
+    opacity: 0.7;
+    background-color: var(--color-light-gray);
+  }
+
+  &--large {
+    height: var(--button-height);
+  }
+
+  &--accent {
+    background-color: var(--color-accent);
+    color: var(--color-light);
+
+    @include hover {
+      background-color: tomato;
+    }
+  }
+
+  &--dark {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+
+    @include hover {
+      background-color: darkred;
+    }
+  }
+
+  &--light {
+    background-color: var(--color-light);
+    color: var(--color-dark);
+  }
+
+  &--transparent {
+    border: none;
+    border: 1px solid var(--color-light);
+    color: var(--color-light);
+    background-color: transparent;
+
+    @include hover {
+      background-color: transparent;
+    }
+
+    &::before {
+      content: "";
+      display: inline-block;
+      border: 10px solid transparent;
+      border-left: 15px solid var(--color-light);
+    }
+  }
+}

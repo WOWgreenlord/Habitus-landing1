@@ -1,0 +1,46 @@
+.hero {
+  @include flex-grow;
+
+  flex-direction: column;
+
+  &__main {
+    @include flex-grow;
+
+    flex-direction: column;
+  }
+
+  &__body {
+    @include flex-grow;
+    
+    flex-direction: column;
+    align-items: center;
+    row-gap: 40px;
+  }
+
+  &__title {
+    margin-top: 119px;
+    line-height: 1.28;
+  }
+
+  &__description {
+    max-width: 673px;
+    text-align: center;
+  }
+
+  &__buttons-container {
+    display: flex;
+    column-gap: 20px;
+  }
+
+  &__rating {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+    height: 36px;
+    border-radius: var(--border-radius-half);
+    background-color: var(--color-dark);
+    padding-inline: 16px;
+    font-size: 14px;
+  }
+}

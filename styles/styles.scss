@@ -1,0 +1,26 @@
+@import
+  "normalize",
+  "fonts",
+  "mixins",
+  "media",
+  "variables",
+  "utils",
+  "globals";
+
+@import
+  'blocks/button',
+  'blocks/grid',
+  'blocks/section',
+  'blocks/header',
+  'blocks/hero',
+  'blocks/background-image',
+  'blocks/background-circle',
+  'blocks/why',
+  'blocks/social-proof',
+  'blocks/inside',
+  'blocks/slider',
+  'blocks/testimonials',
+  'blocks/cta',
+  'blocks/pricing',
+  'blocks/faq',
+  'blocks/footer';

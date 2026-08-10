@@ -1,0 +1,33 @@
+:root {
+  --color-dark: #111827;
+  --color-light: #FFFFFF;
+  --color-gray: #4B5563;
+  --color-light-gray-border: #E5E7EB;
+  --color-light-gray: #F6F6F6;
+  --color-gray-card: #9CA3AF;
+  --color-accent: #FE5D33;
+  --color-blue: #DBEDFB;
+
+  --border-radius: 40px;
+  --border-radius-half: 9999px;
+
+  --font-family-base: 'Inter', sans-serif;
+
+  --container-width: 1240px;
+  --container-padding-x: 100px;
+  --container-width-large: 1380px;
+
+  --section-padding: 50px;
+  --section-padding-y: 110px;
+
+  --input-height: 42px;
+  --button-height: 58px;
+  --button-height-small: 40px;
+
+  --layout-100: 100;
+  --layout-200: 200;
+  --layout-300: 300;
+  --layout-400: 400;
+  
+  --transition-duration: 0.2s;
+}

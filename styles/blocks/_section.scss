@@ -1,0 +1,29 @@
+.section {
+  position: relative;
+
+  &:not(:last-child) {
+    margin-bottom: var(--section-padding-y);
+  }
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    padding: var(--section-padding);
+    height: 783px;
+  }
+
+  &__body {
+    @include flex-grow;
+
+    flex-direction: column;
+  }
+  &--orange {
+    background-color: var(--color-accent);
+    color: var(--color-light);
+  }
+  &--margin-top {
+    margin-top: 30px;
+  }
+  &--border-radius {
+    border-radius: var(--border-radius);
+  }
+}

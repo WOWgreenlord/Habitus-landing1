@@ -1,0 +1,118 @@
+.footer {
+
+  a:hover {
+    color: tomato;
+    fill: currentColor;
+  }
+  @include flex-grow;
+
+  margin-top: 80px;
+  background-color: var(--color-dark);
+  border-radius: var(--border-radius);
+  padding-top: 70px;
+  padding-bottom: 30px;
+  max-width: 1240px;
+  margin-inline: auto;
+  color: var(--color-light);
+  min-height: 408px;
+  font-size: 16px;
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 20px;
+    padding-inline: 50px;
+  }
+
+  &__info {
+    max-width: 340px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+
+    &-description {
+      font-weight: 400;
+      color: var(--color-gray-card);
+    }
+
+    &-links-list {
+      display: flex;
+      column-gap: 20px;
+    }
+
+    &-links-item {
+      color: #9CA3AF;
+    }
+  }
+
+  &__product {
+    display: flex;
+    flex-direction: column;
+    row-gap: 26px;
+
+    &-list {
+      display: flex;
+      flex-direction: column;
+      row-gap: 20px;
+      color: var(--color-gray-card);
+    }
+  }
+
+  &__company {
+    display: flex;
+    flex-direction: column;
+    row-gap: 26px;
+
+    &-list {
+      display: flex;
+      flex-direction: column;
+      row-gap: 20px;
+      color: var(--color-gray-card);
+    }
+  }
+
+  &__newsletter {
+    display: flex;
+    flex-direction: column;
+    row-gap: 26px;
+
+    &-description {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    &-form {
+      display: flex;
+      flex-direction: column;
+      row-gap: 16px;
+      min-width: 285px;
+    }
+
+    &-input {
+      height: var(--button-height-small);
+      border-radius: var(--border-radius-half);
+      background-color: #1f2937;
+      color: #adaebc;
+      padding-left: 26px;
+      border: 1px solid #e5e7eb;
+
+      &::placeholder {
+        color: #adaebc;
+      }
+    }
+  }
+
+  &__copyright {
+    margin-top: auto;
+    text-align: center;
+    color: #6b7280;
+    padding-top: 33px;
+    border-top: 1px solid #1f2937;
+  }
+}

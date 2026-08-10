@@ -1,0 +1,39 @@
+.cta {
+  @include flex-grow;
+
+  background-color: var(--color-blue);
+  min-height: 651px;
+  padding: 80px;
+  border-radius: var(--border-radius);
+
+  &__main {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  &__body {
+    @include flex-grow;
+
+    flex-direction: column;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: end;
+    row-gap: 60px;
+  }
+
+  &__title {
+    max-width: 391px;
+    font-weight: 400;
+    margin-top: auto;
+  }
+
+  &__description {
+    max-width: 484px;
+    text-align: right;
+  }
+}

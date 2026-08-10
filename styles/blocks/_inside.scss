@@ -1,0 +1,17 @@
+.inside {
+  &__main {
+    display: flex;
+    flex-direction: column;
+    row-gap: 80px;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__description {
+    font-weight: 300;
+  }
+}

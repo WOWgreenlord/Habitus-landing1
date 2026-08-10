@@ -1,0 +1,41 @@
+.social-proof {
+
+  &__main {
+    display: flex;
+    column-gap: 60px;
+  }
+
+  &__media {
+    background-color: var(--color-blue);
+    background-image: url('/images/social-proof/habit-tracker.svg');
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: auto;
+    min-width: 600px;
+    min-height: 560px;
+    border-radius: var(--border-radius);
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  &__description {
+    font-weight: 500;
+    font-size: 36px;
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 43px;
+    max-width: 733px;
+    min-height: 136px;
+    background-color: var(--color-light-gray);
+    border-radius: var(--border-radius);
+    padding-inline: 58px;
+  }
+}

@@ -1,0 +1,37 @@
+.circle {
+  @include square(72px);
+
+  position: absolute;
+  border-radius: var(--border-radius-half);
+
+  &--1 {
+    background-color: #f6f6f6;
+    left: 129px;
+    top: 260px;
+  }
+  &--2 {
+    background-color: #fec6c7;
+    left: 260px;
+    top: 405px;
+  }
+  &--3 {
+    background-color: #dbedfb;
+    left: 295px;
+    top: 457px;
+  }
+  &--4 {
+    background-color: #dbedfb;
+    left: 837px;
+    top: 605px;
+  }
+  &--5 {
+    background-color: var(--color-dark);
+    left: 1065px;
+    top: 392px;
+  }
+  &--6 {
+    background-color: #D9B8D5;
+    left: 1101px;
+    top: 260px;
+  }
+}

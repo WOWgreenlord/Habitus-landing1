@@ -1,0 +1,43 @@
+.testimonials {
+
+  &__main {
+    display: flex;
+    flex-direction: column;
+    row-gap: 70px;
+  }
+
+  &__description {
+    font-weight: 300;
+  }
+
+  &__feedback-list {
+    display: flex;
+    column-gap: 40px;
+  }
+
+  &__feedback-item {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    max-width: 387px;
+    border-radius: var(--border-radius);
+    background-color: var(--color-light-gray);
+    padding: 50px;
+    color: var(--color-gray);
+    font-size: 16px;
+  }
+
+  &__feedback-information p {
+    margin: 0;
+  }
+
+  &__feedback-information p:first-child {
+    font-weight: 700;
+    color: var(--color-dark);
+  }
+
+  &__feedback-user {
+    display: flex;
+    column-gap: 15px;
+  }
+}

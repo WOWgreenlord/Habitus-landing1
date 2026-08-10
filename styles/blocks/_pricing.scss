@@ -1,0 +1,115 @@
+.pricing {
+  &__main {
+    display: flex;
+    flex-direction: column;
+    row-gap: 70px;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+  }
+
+  &__plans {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 40px;
+  }
+
+  &__description {
+    font-weight: 300;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    row-gap: 50px;
+    background-color: var(--color-light-gray);
+    border-radius: var(--border-radius);
+    min-width: 600px;
+    padding: 70px;
+    border: 1px solid var(--color-light-gray-border);
+
+    &--dark {
+      background-color: var(--color-dark);
+      color: var(--color-light);
+      border: none;
+
+    }
+
+    &-heading {
+      display: flex;
+      flex-direction: column;
+      row-gap: 12px;
+    }
+
+    &-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    &-title {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    &-popular {
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--color-light);
+      padding: 6px 12px;
+      border-radius: var(--border-radius-half);
+      background-color: var(--color-accent);
+    }
+
+    &-description {
+      font-size: 16px;
+      font-weight: 400;
+      color: var(--color-gray);
+
+      &--gray {
+        color: var(--color-gray-card);
+      }
+    }
+
+    &-price {
+      padding-bottom: 24px;
+      font-size: 36px;
+      font-weight: 700;
+    }
+
+    &-subprice {
+      font-size: 16px;
+      font-weight: 400;
+      color: var(--color-gray-card);
+    }
+
+    &-list {
+      display: flex;
+      flex-direction: column;
+      row-gap: 16px;
+    }
+
+    &-item {
+      display: flex;
+      align-items: center;
+      column-gap: 12px;
+      color: var(--color-dark);
+      font-size: 16px;
+
+      &--lock {
+        color: var(--color-gray);
+      }
+
+      &--dark {
+        color: var(--color-light);
+      }
+    }
+
+    &-button {
+      margin-top: auto;
+    }
+  }
+}

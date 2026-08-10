@@ -1,0 +1,23 @@
+.background-image {
+  position: absolute;
+  bottom: 0;
+
+  &--1 {
+    left: 0;
+    bottom: 0.5px;
+    z-index: var(--layout-100);
+  }
+
+  &--2 {
+    left: 80px;
+  }
+
+  &--3 {
+    left: 1073px;
+    z-index: var(--layout-100);
+  }
+
+  &--4 {
+    left: 1160px;
+  }
+}
